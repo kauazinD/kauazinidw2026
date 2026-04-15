@@ -1,0 +1,32 @@
+* {
+    box-sizing: border-box;
+}
+
+.container {
+    display: flex;
+    background-color: #0f0;
+    padding: 40px;
+    border-radius: 5px;
+    width: 70%;
+    gap: 20px;
+    justify-content: space-between;
+}
+
+body {
+    background-color: #ddd;
+    font-family: Arial, Helvetica, Verdana;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; /*View Height*/
+}
+
+.item {
+    background-color: #ddd;
+    align-content: center;
+    text-align: center;
+    padding: 20px;
+    width: 100px;
+    height: 100px;
+    border-radius: 5px;
+}
